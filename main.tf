@@ -32,7 +32,7 @@ resource "docker_container" "postgres" {
 }
 
 resource "docker_image" "app_image" {
-  name = "app_web:latest"
+  name = "rayenabd/app_web:latest"
 }
 
 resource "docker_container" "app" {
